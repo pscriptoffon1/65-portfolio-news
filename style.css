@@ -1,0 +1,25 @@
+*{
+    box-sizing: border-box;
+}
+.q1{
+    margin-left: 20%;
+}
+.q2{
+    padding: 10px;
+}
+.photo1{
+    height: 720px;
+    width: 100%;
+    background-image: url(https://i.pinimg.com/originals/1e/0b/7a/1e0b7a06594ce602e8d73acc37aacf3b.jpg);
+    background-size: cover;
+}
+.q4{
+    padding: 250px;
+    text-align: center;
+}
+.ss{
+    border: 0px solid;
+}
+.q5{
+    text-align: center;
+}
